@@ -1,4 +1,4 @@
-# Saffron — Voice AI Restaurant Agen
+# Saffron — Voice AI Restaurant Agent
 The agent, **Ben**, can understand spoken customer requests, use tools to interact with a mock restaurant reservation backend, and respond naturally in voice.
 The project provides two interaction modes using the same agent logic and tools:
 
